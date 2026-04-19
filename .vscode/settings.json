@@ -1,0 +1,11 @@
+{
+    "cmake.configureArgs": [
+        "-DSDL3_DIR=C:/VulkanSDK/1.4.341.1/cmake",
+        "-DVMA_INCLUDE_DIR=C:/VulkanSDK/1.4.341.1/Include"
+    ],
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.exportCompileCommandsFile": true,
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "git.ignoreLimitWarning": true
+}

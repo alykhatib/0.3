@@ -1,0 +1,14 @@
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/ArcadeRacerGlue.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/ArcadeRacerGlueTest.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/GlueShaders.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/edit_cache.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/list_install_components.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/install.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/CMakeFiles/install/local.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/_deps/joltphysics-build/CMakeFiles/Jolt.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/_deps/joltphysics-build/CMakeFiles/edit_cache.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/_deps/joltphysics-build/CMakeFiles/rebuild_cache.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/_deps/joltphysics-build/CMakeFiles/list_install_components.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/_deps/joltphysics-build/CMakeFiles/install.dir
+C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build/_deps/joltphysics-build/CMakeFiles/install/local.dir

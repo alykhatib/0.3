@@ -1,0 +1,122 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				},
+				{
+					"build" : "_deps/joltphysics-build",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.joltphysics-build-Debug-10ad4c1ed46d73aba577.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/_deps/joltphysics-src/Build",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ArcadeRacerGlue",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "JoltPhysics",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ArcadeRacerGlue::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ArcadeRacerGlue-Debug-844b1d0085a09fc98a17.json",
+					"name" : "ArcadeRacerGlue",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ArcadeRacerGlueTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ArcadeRacerGlueTest-Debug-031b64216b9f4e1588da.json",
+					"name" : "ArcadeRacerGlueTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GlueShaders::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GlueShaders-Debug-8e7726f5b50eb5de4134.json",
+					"name" : "GlueShaders",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "Jolt::@964e89b4b52406ed572e",
+					"jsonFile" : "target-Jolt-Debug-7bf1c29a90faac15edc1.json",
+					"name" : "Jolt",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Alykh/Downloads/OutBurn/Engine/0.3/build",
+		"source" : "C:/Users/Alykh/Downloads/OutBurn/Engine/0.3"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

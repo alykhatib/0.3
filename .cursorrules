@@ -1,0 +1,50 @@
+# OutBurn Arcade Racer Engine — Cursor Rules
+
+## Project Overview
+C++20 arcade racing engine inspired by Burnout. Single player + AI opponent
+with a takedown cinematic system. Built with Vulkan, Jolt Physics, SDL3.
+
+## Architecture
+- GameLoop: fixed 60Hz physics + variable render, time-scale support for slow-mo
+- VulkanRenderer: forward MSAA pass, reversed-Z depth, Vulkan 1.3
+- ChaseCamera: spring-arm normal mode + cinematic orbit for takedowns
+- VehicleController: raycast suspension, Pacejka tyre model, Burnout feel
+- PhysicsInterpolation: sub-frame lerp between physics snapshots
+- TakedownSequence: slow-mo cinematic + camera shake on impact
+- InputManager: SDL3 gamepad + keyboard with deadzone/power curve
+
+## Key Libraries & Versions
+- Jolt Physics v5.5.0 — JPH:: namespace, Quat.SLERP() is instance method NOT static
+- Vulkan 1.3 via VulkanSDK 1.4.341.x
+- SDL3 (not SDL2)
+- VMA (Vulkan Memory Allocator) header-only in include/
+
+## Critical Math Rules (Jolt v5.5)
+- Vec3 lerp: use  a + (b - a) * t  — no JPH::Vec3::sLerp() exists
+- Quat slerp: use  q1.SLERP(q2, t)  — instance method, NOT JPH::Quat::sSlerp()
+- Rotation axis: Quat.RotateAxisZ() = local forward, RotateAxisX() = local right
+- Camera is Vulkan: proj[1][1] *= -1 (Y-flip), reversed-Z (near=1, far=0)
+- Depth compare must be VK_COMPARE_OP_GREATER, depth clear must be 0.0f
+
+## Coding Standards
+- C++20, MSVC (Build Tools 2022), Windows 11
+- No exceptions in render/physics hot paths — use return false + SDL_Log()
+- All physics dt must be SCALED by timeManager.timeScale before passing to Jolt
+- Camera always receives REAL (unscaled) wall-clock dt — never scaled dt
+- No JPH::Vec3::sLerp or JPH::Quat::sSlerp — these do not exist in v5.5
+
+## File Structure
+include/camera/       — Camera.h (Camera, ChaseCamera, TimeManager, TakedownSequence)
+include/core/         — GameLoop.h
+include/physics/      — VehicleController.h, PhysicsInterpolation.h, JoltIntegration.h
+include/renderer/     — VulkanRenderer.h, MeshBuffer.h
+src/*/                — implementations
+src/shaders/          — forward.vert/frag, line.vert/frag (GLSL → SPIR-V via glslc)
+build/shaders/        — compiled .spv files (runtime location)
+
+## Do Not
+- Do not use throw/exceptions — use SDL_Log + return false
+- Do not hardcode shader paths — they live in build/shaders/ relative to exe
+- Do not call app.renderer->Init() without checking enableValidation first
+- Do not use JPH_COMPILER_CLANG=0 as a compile definition (causes Jolt ODR issues)
+- Do not add GpuUploader.cpp to CMake — GpuUploader is defined in MeshBuffer.cpp
